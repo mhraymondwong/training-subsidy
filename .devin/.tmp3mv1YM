@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(Get-ChildItem)",
+      "Exec(git status)",
+      "Exec(composer)",
+      "Exec(Select-Object)",
+      "Exec(Get-PSDrive)",
+      "Exec(Get-Acl)",
+      "Exec(Test-Path)",
+      "Exec(Measure-Object)",
+      "Exec(Get-Item)",
+      "Exec(Get-Process)",
+      "Exec(Format-List)",
+      "Exec(Write-Output)"
+    ]
+  }
+}
